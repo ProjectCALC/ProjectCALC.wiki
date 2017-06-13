@@ -1,3 +1,3 @@
 Welcome to the ProjectCALC wiki!
 
-ProjectCALC is an RPG made in Python. If you would like to help in any way to the making of this game, check out [this Google Forms] (https://docs.google.com/forms/d/e/1FAIpQLSdHEp5TzAcXcq1Iktp2fE3SQxxCOC1enmgbWpjn5pPBKKsYkg/viewform?usp=sf_link). 
+ProjectCALC is an RPG made in Python. If you would like to help in any way to the making of this game, check out [this Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSdHEp5TzAcXcq1Iktp2fE3SQxxCOC1enmgbWpjn5pPBKKsYkg/viewform?usp=sf_link). 
